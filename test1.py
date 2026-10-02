@@ -3,7 +3,7 @@ sum=0
 temp=num
 while(num>0):
    
-   sum=sum+num*num*num
+   sum=sum+num*num+num
    num=num//10
 print("sum is:",sum)
 '''if(temp==sum):
