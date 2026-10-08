@@ -23,9 +23,12 @@ for i in range(1,11):
    print("sum=",sum)'''
 
 #even and their sum
-sum=0
+'''sum=0
 for i in range(1,11):
    if i%2==0:
       print(i)
       sum=sum+i
-print("sum of even numbers=",sum)
+print("sum of even numbers=",sum)'''
+
+
+
