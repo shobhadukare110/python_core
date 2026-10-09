@@ -11,6 +11,24 @@ print(a)  # Prints the updated list a with b as a sublist'''
 
 #clear() method removes all elements from the list, resulting in an empty list.
 
-fruits = ["apple", "banana", "cherry"]
+'''fruits = ["apple", "banana", "cherry"]
 fruits.clear()
-print(fruits)  # Prints an empty list: [] 
+print(fruits)  # Prints an empty list: [] '''
+
+#copy() method creates a shallow copy of the list, allowing you to create a new list with the same elements.
+
+'''fruits = ["apple", "banana", "cherry"]
+x = fruits.copy()
+print(x)'''
+
+#count() method returns the number of occurrences of a specified element in the list.
+
+'''fruits = [1, 4, 2, 9, 7, 8, 9, 3, 1]
+x = fruits.count(9)
+print(x)  # Prints the count of occurrences of 9 in the list
+
+#index() method returns the index of the first occurrence of a specified element in the list.
+
+fruits = [4, 55, 64, 32, 16, 32]
+x = fruits.index(32)
+print(x)  # Prints the index of the first occurrence of 32 in the list  '''
