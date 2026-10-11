@@ -34,9 +34,9 @@ x = fruits.index(32)
 print(x)  # Prints the index of the first occurrence of 32 in the list  '''
 
 #insert() method allows you to insert an element at a specific index in the list, shifting subsequent elements to the right.  
-fruits = ['apple', 'banana', 'cherry']
+'''fruits = ['apple', 'banana', 'cherry']
 fruits.insert(1, "orange")
-print(fruits)  # Prints the updated list with "orange" inserted at index 1
+print(fruits)  # Prints the updated list with "orange" inserted at index 1'''
 
 #pop() method removes and returns the element at the specified index. If no index is specified, it removes and returns the last element of the list.
 fruits = ['apple', 'banana', 'cherry']
