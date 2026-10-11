@@ -25,20 +25,22 @@ print(x)'''
 
 '''fruits = [1, 4, 2, 9, 7, 8, 9, 3, 1]
 x = fruits.count(9)
-print(x)  # Prints the count of occurrences of 9 in the list
+print(x)  # Prints the count of occurrences of 9 in the list'''
 
 #index() method returns the index of the first occurrence of a specified element in the list.
 
-fruits = [4, 55, 64, 32, 16, 32]
+'''fruits = [4, 55, 64, 32, 16, 32]
 x = fruits.index(32)
 print(x)  # Prints the index of the first occurrence of 32 in the list  '''
 
 #insert() method allows you to insert an element at a specific index in the list, shifting subsequent elements to the right.  
+
 '''fruits = ['apple', 'banana', 'cherry']
 fruits.insert(1, "orange")
 print(fruits)  # Prints the updated list with "orange" inserted at index 1'''
 
 #pop() method removes and returns the element at the specified index. If no index is specified, it removes and returns the last element of the list.
+
 fruits = ['apple', 'banana', 'cherry']
 fruits.pop(1)
 print(fruits)  # Prints the updated list after removing the element at index 1
