@@ -36,4 +36,25 @@ print(sorted(names.keys()))
 #print the sorted list with items.
 print(sorted(names.items()))
 
+#items() Returns a list containing a tuple for each key value pair
+
+mydict = {
+"Id": 101,
+"name": "Merry",
+"Age": 19
+}
+i = mydict.items()
+print(i)
+
+#popitem() Removes the last inserted item (in versions before 3.7, a random item is removed instead)
+
+mydict = {
+"Id": 101,
+"name": "Merry",
+"Age": 19
+}
+p = mydict.popitem()
+print(p)
+
+
 
