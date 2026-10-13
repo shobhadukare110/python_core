@@ -56,5 +56,27 @@ mydict = {
 p = mydict.popitem()
 print(p)
 
+###update() Updates the dictionary with the specified key-value pairs
+
+mydict = {
+"Id": 101,
+"name": "Merry",
+"Age": 19
+}
+mydict.update({"City":"Pune"})
+print(mydict)
+
+#setdefault() Returns the value of the specified key. If the key does not exist: insert the key, with the specified value
+
+mydict = {
+"Id": 101,
+"name": "Merry",
+"Age": 19
+}
+mydict.setdefault("City","Pune")
+print(mydict)
+
+
+
 
 
