@@ -42,3 +42,10 @@ print(c)
 a = {"lotus", "rose", "lily"}
 b = {"Python", "Java", "C"}   
 print(a.issubset(b))
+
+#symmetric_difference() The symmetric_difference() method returns a set that contains all items from both sets, except items that are present in both sets.
+
+x = {"apple", "banana", "cherry"}
+y = {"orange", "grapes", "apple"}
+z = x.symmetric_difference(y)
+print(z)
