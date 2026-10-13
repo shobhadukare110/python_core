@@ -49,3 +49,11 @@ x = {"apple", "banana", "cherry"}
 y = {"orange", "grapes", "apple"}
 z = x.symmetric_difference(y)
 print(z)
+
+#insersection_update() The intersection_update() method removes the items in this set that are not present in other, specified set(s).
+
+x = {"a", "b", "c"}
+y = {"c", "d", "e"}
+z = {"f", "g", "c"}
+x.intersection_update(y, z)
+print(x)
