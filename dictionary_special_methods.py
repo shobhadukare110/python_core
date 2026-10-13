@@ -10,13 +10,13 @@ print(v)'''
 
 #copy() Returns a shallow copy of the dictionary *****************
 
-mydict = {
+'''mydict = {
 "Id": 101,
 "name": "jack",
 "Age": 19
 }
 c = mydict.copy
-print(c)
+print(c)'''
 
 #pop() Removes the specified item from the dictionary
 
@@ -28,5 +28,12 @@ mydict = {
 mydict.pop("Age")
 print(mydict)
 
+#sorted() Returns a sorted list of the dictionary's keys
+
+names = {1:'Pune' ,2:'Satara' ,4:'Sangali' ,3:'Amravti' ,6:'Mumbai'}
+#print a sorted list of the keys
+print(sorted(names.keys()))
+#print the sorted list with items.
+print(sorted(names.items()))
 
 
