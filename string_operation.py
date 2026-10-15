@@ -24,4 +24,3 @@ print(str6)
 str7=""
 list=['h','e','l','l','o']
 str7=str7.join(list)
-print(str7)

@@ -1,3 +1,5 @@
+#count the number of vowels in a string
+
 s="programming"
 count=0
 for ch in s:
