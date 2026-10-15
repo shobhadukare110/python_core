@@ -9,3 +9,13 @@ print(str2)
 str3=str.split()
 print(str3)
 
+#count() method returns the number of occurrences of a substring in the given string.
+str4=str.count("p")
+print(str4)
+
+str1="hello welcome"
+str5=str1.count("e")
+print("occurrences of e:",str5)
+
+
+
