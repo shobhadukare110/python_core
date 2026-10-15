@@ -14,3 +14,14 @@ print(str4)
 
 str4=str1.islower()
 print(str4)
+
+str="Hello World"
+print(len(str))
+
+str6=str1.replace("java","python")
+print(str6)
+
+str7=""
+list=['h','e','l','l','o']
+str7=str7.join(list)
+print(str7)
