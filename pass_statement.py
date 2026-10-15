@@ -14,6 +14,3 @@ print(str2)
 str3 = """triple quotes are generally used for multi-line or docstring comments in Python."""
 print(str3)
 
-str = ["cherry"]
-x = str.index("cherry")
-print(x) 

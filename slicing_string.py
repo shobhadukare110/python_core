@@ -6,3 +6,4 @@ print(str[3:7])
 
 print(str[0:7:3])
 print(str[0:6:9])
+print(str[0:7:2])
