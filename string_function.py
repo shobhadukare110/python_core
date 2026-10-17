@@ -17,7 +17,7 @@ str1="hello welcome"
 str5=str1.count("e")
 print("occurrences of e:",str5)
 
-#escape() method returns a string with backslashes before certain characters.
+'''##escape() method returns a string with backslashes before certain characters.
 txt="hello welcome to python programming"
-print(txt.encode("unicode_escape"))
+print(txt.encode("unicode_escape"))'''
 
