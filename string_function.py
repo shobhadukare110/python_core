@@ -20,7 +20,8 @@ print("occurrences of e:",str5)
 '''##escape() method returns a string with backslashes before certain characters.
 txt="hello welcome to python programming"
 print(txt.encode("unicode_escape"))'''
-str = “Python is a programming language“
+
+str = "Python is Programming Language"
 str2 = str.partition("is")
 print(str2) 
 
